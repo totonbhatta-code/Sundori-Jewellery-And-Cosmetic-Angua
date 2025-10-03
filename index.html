@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sundori Jewellers</title>
+  <meta name="description" content="Sundori Jewellers - Jewellery & Cosmetics">
+  <style>
+    :root{
+      --gold:#b8872a;
+      --gold-dark:#8f6b20;
+      --bg:#ffffff;
+      --muted:#666;
+      --container:1100px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#111}
+    .wrap{max-width:var(--container);margin:30px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:16px;align-items:center}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo svg{width:64px;height:64px}
+    h1{font-size:20px;margin:0}
+    p.tag{margin:0;color:var(--muted);font-size:13px}
+    nav{display:flex;gap:12px}
+    .btn{background:linear-gradient(180deg,var(--gold),var(--gold-dark));border:none;padding:10px 16px;border-radius:10px;color:white;text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;margin-top:28px;align-items:center}
+    .hero-card{padding:28px;border-radius:14px;box-shadow:0 6px 30px rgba(0,0,0,0.06)}
+    .hero h2{margin:0 0 12px 0;font-size:28px}
+    .hero p{color:var(--muted);margin:0 0 18px 0}
+    .hero .actions{display:flex;gap:12px}
+    .section{margin-top:34px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+    .card{border-radius:12px;overflow:hidden;border:1px solid #f0e7d9}
+    .card img{width:100%;height:180px;object-fit:cover;display:block}
+    .card .body{padding:12px}
+    .price{font-weight:700;color:var(--gold)}
+    .about{display:flex;gap:18px;align-items:center}
+    .about img{width:220px;border-radius:12px}
+    .contact-grid{display:grid;grid-template-columns:1fr 360px;gap:18px}
+    iframe{width:100%;height:300px;border:0;border-radius:10px}
+    footer{margin-top:40px;padding:18px 0;text-align:center;color:var(--muted);font-size:13px}
+    .wa{position:fixed;right:20px;bottom:20px;z-index:999}
+    .wa a{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:999px;background:#25D366;color:white;text-decoration:none;font-weight:700;box-shadow:0 8px 20px rgba(37,211,102,0.18)}
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .contact-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sundori Jewellers logo">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#f7e0b6"/>
+                <stop offset="1" stop-color="#b8872a"/>
+              </linearGradient>
+            </defs>
+            <rect width="100" height="100" rx="18" fill="url(#g1)" />
+            <path d="M30 58 C40 72,60 72,70 58 L70 40 C60 28,40 28,30 40 Z" fill="#fff" opacity="0.06" />
+            <path d="M50 26 C58 26,66 34,66 42 C66 54,50 66,50 66 C50 66,34 54,34 42 C34 34,42 26,50 26 Z" fill="#fff"/>
+            <text x="50" y="85" font-size="8" text-anchor="middle" fill="#5b3f12" font-weight="700">Sundori</text>
+          </svg>
+        </div>
+        <div>
+          <h1>Sundori Jewellers</h1>
+          <p class="tag">Jewellery • Cosmetics — Modern & Elegant</p>
+        </div>
+      </div>
+      <nav>
+        <a class="btn" href="#products">Shop</a>
+        <a class="btn" href="#contact">Contact</a>
+      </nav>
+    </header>
+    <section class="hero">
+      <div class="hero-card">
+        <h2>Shine with Sundori</h2>
+        <p>Curated jewellery & premium cosmetics. Handpicked designs, honest prices. Free consultations for special orders.</p>
+        <div class="actions">
+          <a class="btn" href="#products">Browse Products</a>
+          <a class="btn" href="https://wa.me/918637552132" target="_blank">Message on WhatsApp</a>
+        </div>
+      </div>
+      <div><img src="https://via.placeholder.com/360x220.png?text=Featured+Collection"></div>
+    </section>
+    <section id="products" class="section">
+      <h3>Our Products</h3>
+      <div class="grid">
+        <div class="card">
+          <img src="https://via.placeholder.com/600x400.png?text=Gold+Necklace">
+          <div class="body">
+            <h4>Gold Plated Necklace</h4>
+            <div class="price">₹1,599</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="section">
+      <h3>Contact & Location</h3>
+      <div class="contact-grid">
+        <div>
+          <p><strong>Phone / WhatsApp:</strong> +91 86375 52132</p>
+        </div>
+        <div>
+          <iframe loading="lazy" allowfullscreen src="https://www.google.com/maps?q=Durgapur,+West+Bengal,+India&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+    <footer>© 2025 Sundori Jewellers</footer>
+  </div>
+</body>
+</html>
